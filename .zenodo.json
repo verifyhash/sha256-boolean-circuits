@@ -1,0 +1,22 @@
+{
+  "title": "SHA-256 Boolean Circuits: 109,078 Gates (21,827 ANDs), 5-for-5 NIST Dominance, and AND-Depth 448",
+  "upload_type": "software",
+  "description": "<p>Eight verified straight-line Boolean circuits strictly over {AND, XOR, XNOR} (zero NOT gates, zero dead gates) implementing the FIPS 180-4 SHA-256 compression function for both NIST usnistgov/Circuits benchmark specifications (SHA256-Input512 and SHA256-IV256+Input512). No claim of proven global lower-bound optimality is made; descriptions refer to trade-offs in this release:</p><ul><li><strong>SHA256-Input512 (fixed IV):</strong> 109,078 gates (21,827 AND, 0 NOT, GD=5,159, AD=1,604), improving NIST sha256-input512.slp by -6,804 gates and -558 ANDs; strictly dominating 5-for-5 point at 109,900 gates (22,355 AND, 0 NOT, GD=5,036, AD=1,560); shared Brent-Kung at 128,989 gates (GD=2,364, AD=1,077); and lowest-depth pipelined Sklansky at GD=1,049 and AD=448 (7.00 AD/round).</li><li><strong>SHA256-IV256+Input512 (variable IV):</strong> 111,985 gates (22,266 AND, 0 NOT, GD=5,236, AD=1,607), improving NIST sha256-iv256+input512.slp by -6,302 gates and -366 ANDs, Bristol Fashion sha256.txt by -23,088 gates and -307 ANDs, and Goldfeder (2015) by -4,261 gates and -6 ANDs; strictly dominating 5-for-5 point at 112,441 gates (22,596 AND, 0 NOT, GD=5,188, AD=1,596); shared Brent-Kung at 131,808 gates (GD=2,395, AD=1,075); and lowest-depth pipelined Sklansky at GD=1,107 and AD=455 (improving Häner & Soeken arXiv:2006.03845 MD=1,519 at 450,447 ANDs, and improving J. Posner shachain-mpc Sep 2026 self-reported AD=457 at 55,304 ANDs by -2 AD variable-IV / -9 AD fixed-IV at 59,314-60,482 ANDs with complete verified .slp gate lists).</li></ul><p>Includes NIST-compatible .slp files, a zero-dependency 256-vector FIPS 180-4 / hashlib.sha256 verifier with must-fail mutation controls, and SHA-256 checksums.</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "SHA-256",
+    "FIPS 180-4",
+    "Boolean circuit",
+    "straight-line program",
+    "multiplicative complexity",
+    "AND-depth",
+    "NIST Circuits",
+    "MPC"
+  ],
+  "version": "1.0.0"
+}

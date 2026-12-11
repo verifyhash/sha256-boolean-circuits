@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these SHA-256 Boolean circuits, please cite this release."
+title: "SHA-256 Boolean Circuits: 109,078 Gates (21,827 ANDs), 5-for-5 NIST Dominance, and AND-Depth 448"
+authors:
+  - name: "VerifyHash"
+version: "1.0.0"
+date-released: "2026-12-11"
+license: "MIT"
+repository-code: "https://github.com/verifyhash/sha256-boolean-circuits"
